@@ -1,0 +1,14 @@
+{
+  "name": "iot_app",
+  "version": "1.0.1",
+  "description": "This is a dashboard for monitoring the sensors",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [
+    "iot"
+  ],
+  "author": "vikram",
+  "license": "MIT"
+}
